@@ -46,6 +46,11 @@ previous version stays as `default.old`).
 
 [Media Remote button reference](docs/media-remote.md).
 
+## TV episode autoplay
+
+Use **Auto Play Next Episode** in Settings to advance automatically. See the
+[Up Next guide](docs/tv-autoplay.md) for controls and server compatibility.
+
 ## Building
 
 Use Windows with Visual C++ in Visual Studio 2010 SP1 and the Xbox 360 XDK
