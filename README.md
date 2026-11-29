@@ -40,6 +40,12 @@ previous version stays as `default.old`).
 
 ![Controller layout](docs/controls.svg)
 
+### Xbox 360 Universal Media Remote
+
+![Button map for the short white Xbox 360 Universal Media Remote](docs/media-remote-controls.svg)
+
+[Media Remote button reference](docs/media-remote.md).
+
 ## Building
 
 Use Windows with Visual C++ in Visual Studio 2010 SP1 and the Xbox 360 XDK
